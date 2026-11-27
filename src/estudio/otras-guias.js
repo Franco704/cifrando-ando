@@ -7,6 +7,7 @@ export const OTRAS_GUIAS = [
   ] },
   { anio: '3.er año', guias: [
     ['Consultando Ando', 'Bases de Datos (Gestión de Datos)', 'consultando-ando'],
+    ['Prototipando Ando', 'Diseño UX para Productos Digitales', 'prototipando-ando'],
     ['Backeando Ando', 'Desarrollo de Software: backend', 'backeando-ando'],
     ['Fronteando Ando', 'Desarrollo de Software: frontend', 'fronteando-ando'],
     ['Diseñando Ando', 'Diseño de Sistemas de Información', 'disenando-ando'],

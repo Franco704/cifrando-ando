@@ -1,0 +1,32 @@
+/* Base: elementos HTML sin clase. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--barra) + 12px); }
+body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 1.0625rem/1.6 var(--f-texto); font-optical-sizing: auto; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+body.sin-scroll { overflow: hidden; }
+h1, h2, h3, h4 { font-family: var(--f-texto); font-weight: 600; line-height: 1.15; letter-spacing: -.012em; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(var(--t-3), 5vw, var(--t-4)); font-variation-settings: 'opsz' 60; }
+h2 { font-size: var(--t-2); margin: var(--e-7) 0 var(--e-3); font-variation-settings: 'opsz' 40; }
+h3 { font-size: var(--t-1); margin: var(--e-6) 0 var(--e-2); }
+h4 { font-size: 1.0625rem; margin: var(--e-5) 0 var(--e-2); }
+p, ul, ol, dl, figure, blockquote { margin: 0 0 var(--e-4); }
+ul, ol { padding-left: 1.3em; }
+li { margin-bottom: .3em; }
+li::marker { color: var(--tenue); }
+a { color: var(--acento); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+strong, b { font-weight: 650; }
+mark { background: color-mix(in oklab, var(--uv) 45%, transparent); color: inherit; padding: 0 .12em; border-radius: 2px; }
+code, kbd { font: 500 .82em/1 var(--f-mono); background: var(--superficie-2); padding: .18em .36em; border-radius: var(--r-1); }
+sup { line-height: 0; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--linea); }
+th { font-weight: 650; color: var(--tinta-2); background: var(--superficie-2); }
+img, svg, canvas, iframe { max-width: 100%; }
+input, select, textarea, button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+::selection { background: color-mix(in oklab, var(--acento) 30%, transparent); }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.saltar { position: absolute; left: 8px; top: -60px; z-index: 100; padding: 10px 14px; background: var(--tinta); color: var(--papel); border-radius: var(--r-2); }
+.saltar:focus { top: 8px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

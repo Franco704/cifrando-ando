@@ -1,0 +1,77 @@
+/* Plantillas: cómo se disponen las páginas (lección, portada, recursos). Texto siempre alineado a la izquierda. */
+.leccion { max-width: 820px; }
+.leccion-cab { position: relative; padding-right: 92px; margin-bottom: var(--e-4); }
+.leccion-sello { position: absolute; top: 0; right: 0; width: 80px; color: var(--c, var(--guilloche)); opacity: .75; }
+.leccion-sello svg { width: 100%; height: auto; }
+.leccion-pos { margin: var(--e-2) 0 0; color: var(--tenue); font-size: .95rem; }
+.cuerpo { max-width: 100%; }
+.cuerpo > p, .cuerpo > ul, .cuerpo > ol { max-width: var(--medida); }
+.hecha-fila { margin: var(--e-7) 0 var(--e-4); }
+.hecha-btn[aria-pressed='true'] { color: var(--ok); border-color: var(--ok); background: color-mix(in oklab, var(--ok) 10%, var(--superficie)); }
+.paginador { display: grid; gap: var(--e-3); margin-top: var(--e-5); }
+.paginador a { display: grid; gap: 2px; padding: var(--e-3) var(--e-4); border: 1px solid var(--linea); border-radius: var(--r-2); text-decoration: none; color: var(--tinta); background: var(--superficie); }
+.paginador a:hover { border-color: var(--c, var(--acento)); }
+.paginador small { color: var(--tenue); }
+.paginador .sig { text-align: right; }
+@media (min-width: 640px) { .paginador { grid-template-columns: 1fr 1fr; } }
+
+/* Portada */
+.inicio { max-width: 1120px; }
+.portada > * { min-width: 0; }
+.portada { grid-template-columns: minmax(0, 1fr); display: grid; gap: var(--e-6); align-items: center; padding: var(--e-3) 0 var(--e-5); }
+.portada h1 { font-size: clamp(3rem, 13vw, 6.4rem); line-height: .92; font-weight: 500; letter-spacing: -.035em; font-variation-settings: 'opsz' 72; }
+/* El nombre se imprime como intaglio: tinta llena con una línea de microtexto debajo */
+.portada h1::after { content: 'cifrando ando cifrando ando cifrando ando cifrando ando cifrando ando cifrando ando cifrando ando cifrando ando'; display: block; overflow: hidden; white-space: nowrap; margin-top: 14px; font: 600 5px/6px var(--f-mono); letter-spacing: .6px; color: var(--sello); width: min(100%, 26rem); }
+.portada-lede { font-size: 1.18rem; color: var(--tinta-2); max-width: 52ch; margin-top: var(--e-4); }
+@media (min-width: 960px) { .portada { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: var(--e-7); } }
+.seguir { padding: var(--e-3) 0; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+.seguir p { margin: 0; }
+.parcial-sec h2 { color: var(--c); }
+.mods { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--linea); }
+.mods li { margin: 0; border-bottom: 1px solid var(--linea); }
+.mod { display: grid; grid-template-columns: 44px 1fr; gap: 2px var(--e-3); padding: var(--e-4) 0; color: var(--tinta); text-decoration: none; }
+.mod:hover .mod-tit { color: var(--c); }
+.mod-sello { grid-row: 1 / span 4; color: var(--c); }
+.mod-tag { font-size: .88rem; color: var(--tenue); }
+.mod-tit { font-size: var(--t-1); font-weight: 600; line-height: 1.2; }
+.mod-blurb { color: var(--tinta-2); font-size: .98rem; max-width: 64ch; }
+.mod-estado { display: grid; gap: 4px; margin-top: 6px; max-width: 260px; }
+.mod-estado small { color: var(--tenue); font-size: .84rem; }
+@media (min-width: 900px) { .mod { grid-template-columns: 44px minmax(0, 1fr) minmax(0, 1.3fr) 200px; align-items: center; } .mod-sello { grid-row: 1 / span 2; } .mod-tag { grid-column: 2; } .mod-tit { grid-column: 2; } .mod-blurb { grid-column: 3; grid-row: 1 / span 2; } .mod-estado { grid-column: 4; grid-row: 1 / span 2; margin: 0; } }
+.parcial-sec > .acciones { margin-top: var(--e-4); }
+.herr { list-style: none; padding: 0; display: grid; gap: var(--e-3); }
+.herr li { margin: 0; }
+.herr a { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; height: 100%; padding: var(--e-4); border: 1px solid var(--linea); border-radius: var(--r-2); background: var(--superficie); color: var(--tinta); text-decoration: none; }
+.herr a:hover { border-color: var(--acento); }
+.herr svg { grid-row: 1 / span 2; color: var(--acento); }
+.herr span { color: var(--tenue); font-size: .93rem; }
+@media (min-width: 640px) { .herr { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1024px) { .herr { grid-template-columns: repeat(4, 1fr); } }
+.gracias p { max-width: var(--medida); }
+.otras h3 { font-size: 1rem; color: var(--tenue); }
+.otras-l { list-style: none; padding: 0; display: grid; gap: 6px; }
+.otras-l li { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0; }
+.otras-l span { color: var(--tenue); }
+@media (min-width: 768px) { .otras-l { grid-template-columns: 1fr 1fr; } }
+
+/* Recursos */
+.examen { margin: var(--e-3) 0; border: 1px solid var(--linea); border-radius: var(--r-2); background: var(--superficie); }
+.examen > summary { cursor: pointer; display: grid; gap: 2px; padding: var(--e-3) var(--e-4); min-height: 44px; }
+.examen > summary span { color: var(--tenue); font-size: .92rem; }
+.examen-cuerpo { padding: 0 var(--e-4) var(--e-4); }
+.examen .ejercicio { background: var(--papel); }
+.labs-lista { list-style: none; padding: 0; display: grid; gap: var(--e-2); }
+.labs-lista li { margin: 0; }
+.labs-lista a { display: grid; gap: 2px; padding: var(--e-3) var(--e-4); border: 1px solid var(--linea); border-left: 3px solid var(--c); border-radius: var(--r-2); background: var(--superficie); color: var(--tinta); text-decoration: none; }
+.labs-lista a:hover { border-color: var(--c); }
+.labs-cap { font-size: .84rem; color: var(--c); font-weight: 600; }
+.labs-lista span:last-child { color: var(--tenue); font-size: .93rem; }
+@media (min-width: 768px) { .labs-lista { grid-template-columns: 1fr 1fr; } }
+.hitos { list-style: none; padding: 0; counter-reset: hito; }
+.hitos li { margin: 0 0 var(--e-2); }
+.hitos label { display: grid; grid-template-columns: auto 1fr; gap: 12px; padding: var(--e-3); border: 1px solid var(--linea); border-radius: var(--r-2); background: var(--superficie); cursor: pointer; }
+.hitos input { margin-top: 3px; }
+.hitos strong { display: block; }
+.hitos label:has(input:checked) { border-color: var(--ok); }
+.hitos-av { color: var(--tenue); }
+.pagina-fichas .campos { max-width: 520px; }

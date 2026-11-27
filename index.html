@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Cifrando Ando</title>
+  <meta name="description" content="Guía de estudio de Seguridad Informática (UTN-FRT): propiedades de la información, análisis de riesgo y PPPI, políticas, delitos informáticos, validación, respaldos, criptografía, Kerberos, SSL, malware, auditoría e informática forense, con laboratorios, parciales modelo y los TP resueltos." />
+  <meta name="theme-color" content="#eef1ee" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#15112a" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content="Cifrando Ando" />
+  <meta property="og:description" content="Seguridad Informática de la UTN-FRT con laboratorios, parciales modelo y los TP resueltos." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2318263d'/%3E%3Cg fill='none' stroke='%23b8d8d0' stroke-width='1.2'%3E%3Cellipse cx='16' cy='16' rx='11' ry='5'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='5' transform='rotate(60 16 16)'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='5' transform='rotate(120 16 16)'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23e45d8e'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@87.5..112.5,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap" />
+  <!-- Atomic design: tokens → base → átomos → moléculas → organismos → plantillas -->
+  <link rel="stylesheet" href="styles/1-tokens.css" />
+  <link rel="stylesheet" href="styles/2-base.css" />
+  <link rel="stylesheet" href="styles/3-atomos.css" />
+  <link rel="stylesheet" href="styles/4-moleculas.css" />
+  <link rel="stylesheet" href="styles/5-organismos.css" />
+  <link rel="stylesheet" href="styles/6-laboratorios.css" />
+  <link rel="stylesheet" href="styles/7-plantillas.css" />
+  <script>
+    // Tema guardado antes de pintar, para evitar el parpadeo
+    try { const t = localStorage.getItem('si-tema'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  <header class="barra">
+    <button class="boton-icono boton-menu" id="botonMenu" type="button" aria-label="Abrir el índice" aria-expanded="false" aria-controls="cajon"></button>
+    <a class="marca" href="#/"><svg class="marca-signo" viewBox="0 0 22 22" aria-hidden="true"><ellipse cx="11" cy="11" rx="9" ry="4"/><ellipse cx="11" cy="11" rx="9" ry="4" transform="rotate(60 11 11)"/><ellipse cx="11" cy="11" rx="9" ry="4" transform="rotate(120 11 11)"/><circle class="k" cx="11" cy="11" r="2"/></svg>Cifrando Ando</a>
+    <nav class="barra-enlaces" aria-label="Herramientas de estudio" id="barraEnlaces"></nav>
+    <div class="avance" id="avance"></div>
+    <button class="boton-icono" id="botonTema" type="button" aria-label="Luz ultravioleta (tema oscuro)"></button>
+  </header>
+
+  <div class="marco">
+    <nav class="cajon" id="cajon" aria-label="Índice de la materia">
+      <div class="cajon-cabeza">
+        <p>Índice</p>
+        <button class="boton-icono" id="cerrarCajon" type="button" aria-label="Cerrar el índice"></button>
+      </div>
+      <label class="buscar">
+        <span class="sr-only">Buscar un tema</span>
+        <input type="search" id="buscar" placeholder="Buscar: PPPI, RSA, Kerberos…" autocomplete="off" />
+      </label>
+      <ul class="herramientas" id="herramientas"></ul>
+      <div id="indice"></div>
+      <a class="hub" href="https://utn-ando.github.io/">Ver las otras materias en UTN Ando</a>
+    </nav>
+    <div class="velo" id="velo" hidden></div>
+    <main id="principal" tabindex="-1">
+      <noscript><p>Esta guía necesita JavaScript para los laboratorios y las preguntas.</p></noscript>
+    </main>
+    <aside class="riel" id="riel" aria-label="En esta lección"></aside>
+  </div>
+
+  <nav class="dock" aria-label="Accesos rápidos" id="dock"></nav>
+</body>
+</html>

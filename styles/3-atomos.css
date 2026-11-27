@@ -1,0 +1,29 @@
+/* Átomos: botones, campos, medidor, roseta, contador. */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 9px 18px;
+  border: 1px solid var(--linea); border-radius: var(--r-2); background: var(--superficie); color: var(--tinta);
+  font: 600 1rem/1.2 var(--f-texto); text-decoration: none; cursor: pointer; transition: border-color .15s, background .15s;
+}
+.btn:hover { border-color: var(--tinta-2); text-decoration: none; }
+.btn.primario { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+.btn.primario:hover { background: var(--acento); border-color: var(--acento); }
+.btn.sm { min-height: 38px; padding: 6px 12px; font-size: .94rem; }
+.btn[aria-current], .btn[aria-pressed='true'] { background: var(--c-suave, var(--acento-suave)); border-color: var(--c, var(--acento)); color: var(--c, var(--acento)); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.boton-icono { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: var(--r-2); background: none; color: var(--tinta); cursor: pointer; }
+.boton-icono:hover { background: var(--superficie-2); }
+#botonTema[aria-pressed='true'] { color: var(--uv); }
+
+input:not([type='checkbox']):not([type='radio']):not([type='range']), select, textarea {
+  min-height: 44px; width: 100%; padding: 9px 11px; border: 1px solid var(--linea); border-radius: var(--r-2); background: var(--superficie);
+}
+textarea { resize: vertical; line-height: 1.45; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--acento); outline-offset: -1px; border-color: transparent; }
+input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; accent-color: var(--acento); flex: none; }
+input[type='range'] { width: 100%; accent-color: var(--acento); min-height: 32px; }
+
+.medidor { display: block; height: 4px; background: var(--superficie-2); overflow: hidden; border-radius: 2px; }
+.medidor > span { display: block; height: 100%; background: var(--c, var(--acento)); }
+.contador { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 99px; font: 600 .7rem/1 var(--f-mono); background: var(--sello); color: var(--papel); }
+.roseta { color: var(--guilloche); display: block; }
+.chip { display: inline-block; padding: 2px 9px; border: 1px solid var(--linea); border-radius: 99px; font-size: .85rem; }

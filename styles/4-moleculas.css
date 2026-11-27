@@ -1,0 +1,105 @@
+/* Moléculas: piezas de redacción y de estudio que combinan átomos. */
+.tldr { font-size: 1.16rem; line-height: 1.55; color: var(--tinta-2); max-width: var(--medida); }
+.miga { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-bottom: var(--e-3); font-size: .95rem; color: var(--tenue); }
+.miga a { color: var(--c, var(--acento)); }
+.miga-par { color: var(--tenue); }
+.h2-par { display: block; margin-bottom: 4px; font-size: .9rem; font-weight: 500; color: var(--c, var(--tenue)); letter-spacing: 0; }
+.sec-lede { color: var(--tenue); margin-top: calc(var(--e-2) * -1); }
+.muted-s { color: var(--tenue); font-size: .92rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: var(--e-2); }
+.filtro { display: flex; flex-wrap: wrap; gap: 6px; margin: var(--e-4) 0; }
+.q-link { margin: var(--e-2) 0 0; font-size: .95rem; }
+
+/* Nota: el borde izquierdo dice qué tipo de nota es */
+.nota { margin: var(--e-5) 0; padding: var(--e-3) var(--e-4); border-left: 3px solid var(--guilloche); background: var(--superficie); border-radius: 0 var(--r-2) var(--r-2) 0; max-width: var(--medida); }
+.nota p:last-child { margin-bottom: 0; }
+.nota.tip { border-left-color: var(--acento); }
+.nota.warn { border-left-color: var(--error); }
+/* Lo que se toma en el parcial: un sello bordó */
+.nota.exam { border-left-color: var(--sello); background: var(--sello-suave); }
+.nota.exam::before { content: 'Para el parcial'; display: block; margin-bottom: 4px; font-size: .85rem; font-weight: 600; color: var(--sello); }
+
+.def { margin: var(--e-5) 0; padding: var(--e-4); border: 1px solid var(--linea); border-radius: var(--r-2); background: var(--superficie); max-width: var(--medida); }
+.def figcaption { font-weight: 650; color: var(--acento); margin-bottom: 4px; }
+.def blockquote { margin: 0; font-style: italic; font-size: 1.08rem; }
+.def blockquote p { margin: 0; }
+.def-src { margin: 8px 0 0; font-size: .9rem; color: var(--tenue); }
+
+.terminos { display: grid; gap: 0; margin: var(--e-4) 0; max-width: var(--medida); }
+.terminos > div { padding: 10px 0; border-bottom: 1px solid var(--linea); }
+.terminos dt { font-weight: 650; }
+.terminos dd { margin: 2px 0 0; color: var(--tinta-2); }
+@media (min-width: 768px) { .terminos > div { display: grid; grid-template-columns: 13em 1fr; gap: 16px; } .terminos dd { margin: 0; } }
+
+/* Flujo: solo para secuencias reales, numeradas */
+.flujo { list-style: none; counter-reset: paso; padding: 0; max-width: var(--medida); }
+.flujo > li { counter-increment: paso; position: relative; padding: 2px 0 10px 2.4em; margin: 0; border-left: 1px solid var(--linea); margin-left: .9em; }
+.flujo > li:last-child { border-left-color: transparent; }
+.flujo > li::before { content: counter(paso); position: absolute; left: -.9em; top: 0; width: 1.8em; height: 1.8em; display: grid; place-items: center; border-radius: 50%; background: var(--papel); border: 1px solid var(--c, var(--acento)); color: var(--c, var(--acento)); font: 600 .78rem/1 var(--f-mono); }
+
+.tabla { position: relative; overflow-x: auto; margin: var(--e-4) 0; border: 1px solid var(--linea); border-radius: var(--r-2); background: var(--superficie); -webkit-overflow-scrolling: touch; }
+.tabla table { min-width: 480px; }
+.tabla tr:last-child td { border-bottom: 0; }
+pre.code { margin: var(--e-4) 0; padding: var(--e-4); overflow-x: auto; background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--r-2); font: 400 .8rem/1.6 var(--f-mono); }
+.fig { margin: var(--e-5) 0; }
+.fig figcaption { font-size: .9rem; color: var(--tenue); }
+
+.metas { margin: var(--e-5) 0; padding: var(--e-4); border: 1px dashed var(--linea); border-radius: var(--r-2); max-width: var(--medida); }
+.metas p { margin: 0 0 6px; font-weight: 600; }
+.metas ul { margin: 0; }
+
+/* Ejercicio y consigna */
+.ejercicio { margin: var(--e-4) 0; padding: var(--e-4); background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--r-2); }
+.ej-cab { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; }
+.ej-tag { font-weight: 650; color: var(--c, var(--acento)); }
+.ej-nivel { font-size: .85rem; color: var(--tenue); }
+.ejercicio h3 { margin: 0 0 8px; font-size: 1.12rem; }
+.ej-consigna p:last-child { margin-bottom: 8px; }
+.pista, .solucion { margin-top: 8px; border-top: 1px solid var(--linea); padding-top: 8px; }
+.pista > summary, .solucion > summary, .lab-mas > summary { cursor: pointer; font-weight: 600; color: var(--acento); min-height: 32px; display: flex; align-items: center; }
+.sol-cuerpo { padding-top: 8px; }
+.consigna .ejercicio { margin-bottom: 0; }
+.consigna { margin-bottom: var(--e-4); }
+
+/* Opción múltiple */
+.quiz { list-style: none; padding: 0; margin: 0; }
+.q { margin: 0 0 var(--e-4); }
+.q fieldset { margin: 0; padding: var(--e-4); border: 1px solid var(--linea); border-radius: var(--r-2); background: var(--superficie); min-width: 0; }
+.q legend { padding: 0; font-weight: 600; float: left; width: 100%; margin-bottom: var(--e-3); }
+.q legend + * { clear: both; }
+.q-n { color: var(--tenue); font-family: var(--f-mono); font-size: .85rem; margin-right: 4px; }
+.q-from { display: block; margin-top: 4px; font-weight: 400; font-size: .88rem; color: var(--tenue); }
+.q-opts { display: grid; gap: 6px; }
+.opt { display: grid; grid-template-columns: auto auto 1fr; gap: 10px; align-items: start; padding: 10px 12px; border: 1px solid var(--linea); border-radius: var(--r-2); cursor: pointer; background: var(--papel); }
+.opt:hover { border-color: var(--tinta-2); }
+.opt input { margin: 2px 0 0; }
+.opt-l { font: 600 .78rem/1.6 var(--f-mono); color: var(--tenue); }
+.opt.right { border-color: var(--ok); background: color-mix(in oklab, var(--ok) 12%, var(--papel)); }
+.opt.wrong { border-color: var(--error); background: color-mix(in oklab, var(--error) 10%, var(--papel)); }
+.q.is-ok fieldset { border-color: var(--ok); }
+.q.is-bad fieldset { border-color: var(--error); }
+.q-feedback:not(:empty) { margin-top: var(--e-3); }
+.q-feedback p { margin: 0 0 4px; }
+.exam-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3); margin-top: var(--e-4); }
+.exam-left { margin: 0; color: var(--tenue); }
+.score { margin: var(--e-5) 0; padding: var(--e-5); border: 1px solid var(--linea); border-radius: var(--r-3); background: var(--superficie); text-align: center; }
+.ring { width: 120px; height: 120px; }
+.ring circle { fill: none; stroke-width: 9; }
+.ring .bg { stroke: var(--superficie-2); }
+.ring .fg { stroke: var(--ok); transform: rotate(-90deg); transform-origin: 60px 60px; stroke-linecap: round; }
+.score.fail .ring .fg { stroke: var(--error); }
+.ring text { font: 600 22px var(--f-mono); fill: var(--tinta); text-anchor: middle; }
+.score-mods { list-style: none; padding: 0; max-width: 420px; margin: 0 auto var(--e-4); text-align: left; }
+.score-mods li { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--linea); padding: 6px 0; }
+.reloj-fila { display: flex; align-items: center; gap: var(--e-3); margin: var(--e-4) 0; }
+.reloj { font: 600 1.6rem/1 var(--f-mono); }
+.reloj.poco { color: var(--error); }
+
+/* Fichas en lista */
+.fichas { display: grid; gap: var(--e-3); margin: var(--e-4) 0; }
+.ficha { padding: var(--e-3) var(--e-4); background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--r-2); }
+.ficha dt { font-weight: 650; margin-bottom: 4px; }
+.ficha dd { margin: 0; }
+.ficha small { display: block; margin-top: 4px; color: var(--tenue); }
+.ficha ol, .tarjeta ol { margin: 0; padding-left: 1.2em; }
+@media (min-width: 768px) { .fichas { grid-template-columns: 1fr 1fr; } }

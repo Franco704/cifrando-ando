@@ -1,0 +1,18 @@
+// Las otras guías de estudio de la UTN, agrupadas por año de la carrera.
+export const OTRAS_GUIAS = [
+  { anio: '2.º año', guias: [
+    ['Integrando Ando', 'Análisis Matemático II', 'integrando-ando'],
+    ['Operando Ando', 'Sistemas Operativos', 'operando-ando'],
+    ['Induciendo Ando', 'Física II', 'induciendo-ando'],
+  ] },
+  { anio: '3.er año', guias: [
+    ['Consultando Ando', 'Bases de Datos (Gestión de Datos)', 'consultando-ando'],
+    ['Backeando Ando', 'Desarrollo de Software: backend', 'backeando-ando'],
+    ['Fronteando Ando', 'Desarrollo de Software: frontend', 'fronteando-ando'],
+    ['Diseñando Ando', 'Diseño de Sistemas de Información', 'disenando-ando'],
+    ['Iterando Ando', 'Análisis Numérico (Matemática Superior)', 'iterando-ando'],
+    ['Modulando Ando', 'Comunicación de Datos', 'modulando-ando'],
+    ['Probando Ando', 'Probabilidad y Estadística', 'probando-ando'],
+    ['Economizando Ando', 'Economía', 'economizando-ando'],
+  ] },
+];

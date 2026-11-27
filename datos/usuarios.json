@@ -1,0 +1,10 @@
+{
+  "pagina": 1,
+  "total": 3,
+  "servidor": "Apache/2.4.29 (Ubuntu) PHP/7.2.24",
+  "usuarios": [
+    { "id": 101, "nombre": "Ana Prueba", "carrera": "Ingeniería en Sistemas", "legajo": "50001", "dni": "40111222", "email": "ana.prueba@ejemplo.test", "password": "ana2026", "token_sesion": "c3VwZXJzZWNyZXRvLWRlbW8tMTAx", "es_admin": false, "certificado_medico": "Asma, licencia del 03/05 al 10/05" },
+    { "id": 102, "nombre": "Beto Ficticio", "carrera": "Ingeniería Civil", "legajo": "50002", "dni": "39222333", "email": "beto.ficticio@ejemplo.test", "password_md5": "e10adc3949ba59abbe56e057f20f883e", "token_sesion": "c3VwZXJzZWNyZXRvLWRlbW8tMTAy", "es_admin": false, "certificado_medico": null },
+    { "id": 103, "nombre": "Caro Inventada", "carrera": "Ingeniería en Sistemas", "legajo": "50003", "dni": "41333444", "email": "caro.inventada@ejemplo.test", "password": "admin", "token_sesion": "c3VwZXJzZWNyZXRvLWRlbW8tMTAz", "es_admin": true, "certificado_medico": null }
+  ]
+}

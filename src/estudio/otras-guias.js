@@ -15,5 +15,7 @@ export const OTRAS_GUIAS = [
     ['Modulando Ando', 'Comunicación de Datos', 'modulando-ando'],
     ['Probando Ando', 'Probabilidad y Estadística', 'probando-ando'],
     ['Economizando Ando', 'Economía', 'economizando-ando'],
+  ] },  { anio: '4.º año', guias: [
+    ['Legislando Ando', 'Legislación: derecho civil, sociedades, trabajo y ejercicio profesional', 'legislando-ando'],
   ] },
 ];

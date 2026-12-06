@@ -1,5 +1,8 @@
 // Las otras guías de estudio de la UTN, agrupadas por año de la carrera.
 export const OTRAS_GUIAS = [
+  { anio: '1.er año', guias: [
+    ['Proyectando Ando', 'Álgebra y Geometría Analítica', 'proyectando-ando'],
+  ] },
   { anio: '2.º año', guias: [
     ['Integrando Ando', 'Análisis Matemático II', 'integrando-ando'],
     ['Operando Ando', 'Sistemas Operativos', 'operando-ando'],

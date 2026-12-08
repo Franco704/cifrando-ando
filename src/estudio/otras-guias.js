@@ -3,6 +3,7 @@ export const OTRAS_GUIAS = [
   { anio: '1.er año', guias: [
     ['Proyectando Ando', 'Álgebra y Geometría Analítica', 'proyectando-ando'],
     ['Depurando Ando', 'Algoritmos y Estructuras de Datos', 'depurando-ando'],
+    ['Modelando Ando', 'Sistemas y Procesos de Negocio', 'modelando-ando'],
   ] },
   { anio: '2.º año', guias: [
     ['Integrando Ando', 'Análisis Matemático II', 'integrando-ando'],
